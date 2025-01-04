@@ -1,0 +1,3 @@
+# Welcome to the baranium wiki!
+
+Currently under construction but hopefully in near future fully documented...
