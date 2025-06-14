@@ -8,7 +8,7 @@ Here's a list of all of the current available types:
 |  Type  | Description |
 | ------ | ----------- |
 | void | A type that is reserved for function return types only, `void` means no data |
-| object | A 64-bit data object that can holy anything arbitratily (most used as a passthrough type for function binding in libraries for unknown datatypes) |
+| object | A 64-bit data object that can hold anything arbitrarily (most used as a passthrough type for function binding in libraries for unknown datatypes) |
 | string | A normal string object |
 | bool | A boolean type that can represent either `true` or `false` |
 | float | A 32-bit floating point number aka a number with decimal places |
@@ -27,7 +27,7 @@ Here's a list of all of the current available types:
 Variables are declared by giving them a type, name and optionally an initial value.
 If the variable is not defined in the global space, the value can be set using anything.
 If however you want to define a global variable, you can only set constant values that
-don't depend on any execution (i.e. function calls, mathemetical operations, etc.).
+don't depend on any execution (i.e. function calls, mathematical operations, etc.).
 A variable definition would look like this:
 ```
 int variablename = 10;
@@ -38,7 +38,7 @@ float sin_of_pi = sinf(3.1415);
 > **`global space`** means that a variable/field is defined outside of a function.
 
 Fields behave pretty much the same as variables. The only difference is that fields are
-accessible by the user outside of the runtime, menaing that while the runtime runs, the
+accessible by the user outside of the runtime, meaning that while the runtime runs, the
 value of fields can be changed and accessed by the user and **can only be defined in the global space**.
 
 To define a field, add the `field` keyword before defining a global variable.
@@ -64,7 +64,7 @@ The `define` keyword tells the compiler that there will be a function declaratio
 > Functions can only be declared in the global space.
 The `type1` and `type2` are placeholders for actual typenames.
 
-Specifying function parameters is of course optional, if there are no parameters for the function, the parenthesis can just be left empty inbetween.
+Specifying function parameters is of course optional, if there are no parameters for the function, the parenthesis can just be left empty.
 If you wish to only declare the function, you can end the declaration with a semicolon (`;`).
 ```
 define function_name();
@@ -134,7 +134,7 @@ while(condition);
 Some currently unused features include:
 | Feature | Description |
 | ------- | ----------- |
-| attach | Originally for attaching to a gameobject, scrapped but kept in place for later repurposing |
-| detach | Originally for detaching from a gameobject, scrapped but kept in place for later repurposing |
-| instantiate | Originally for creating gameobjects from a template, scrapped but kept in place for later repurposing |
-| delete | Originally for deleting gameobjects, scrapped but kept in place for later repurposing |
+| attach | Originally for attaching to a game object, scrapped but kept in place for later repurposing |
+| detach | Originally for detaching from a game object, scrapped but kept in place for later repurposing |
+| instantiate | Originally for creating game objects from a template, scrapped but kept in place for later repurposing |
+| delete | Originally for deleting game objects, scrapped but kept in place for later repurposing |

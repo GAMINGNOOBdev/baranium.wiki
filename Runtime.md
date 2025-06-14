@@ -13,7 +13,7 @@ runtime has to be set as the new current context which can be done using
 <span style="color:rgb(4, 247, 16)">> **Note**: Only one runtime can be the current context</span><br/>
 
 In order to properly close the runtime handle, the user has to call `baranium_cleanup` at the end of
-execution with the appropiate runtime handle as an argument. Otherwise memory leaks will occur.<br/>
+execution with the appropriate runtime handle as an argument. Otherwise memory leaks will occur.<br/>
 <br/>
 Example:<br/>
 
