@@ -51,7 +51,7 @@ values to fields on program startup.
 
 ## Functions
 
-Functions can be either fully declared or just pre-defined. Pre-defined functions will have to be added from within the runtime as callbacks or loader from a library.
+Functions can be either fully declared or just pre-defined. Pre-defined functions will have to be added from within the runtime using internal callbacks or can be loaded from a library.
 The general syntax for a function works like this:
 ```
 define function_name(type1 parameter1, type2 parameter2)
@@ -59,10 +59,8 @@ define function_name(type1 parameter1, type2 parameter2)
     <function contents> ....
 }
 ```
-The `define` keyword tells the compiler that there will be a function declaration coming.<br/>
 > [!NOTE]
 > Functions can only be declared in the global space.
-The `type1` and `type2` are placeholders for actual typenames.
 
 Specifying function parameters is of course optional, if there are no parameters for the function, the parenthesis can just be left empty.
 If you wish to only declare the function, you can end the declaration with a semicolon (`;`).
@@ -94,6 +92,20 @@ else
     .... whatever
 }
 ```
+
+
+The only difference between if-else statements in C and in baranium is that conditions are checked fully.
+Take a look at this example in C:
+```c
+struct custom_datatype* object = ....;
+if (!object && object->custom_member)
+{
+    ....
+}
+```
+Normally in C, if `!object` is not met, the condition would already return false, therefore the second condition will be skipped and the nested statements would not be executed.
+In baranium however, both conditions are be checked and their results compared to each other.
+Therefore it is advised to check conditions that rely on each other separately when using baranium.
 
 ## Loops
 Similar to if-else statements, loops work exactly the same as in C.
