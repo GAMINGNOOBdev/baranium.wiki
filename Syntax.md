@@ -1,8 +1,7 @@
-# Syntax
 The syntax of baranium is pretty similar to a mix of the syntax of languages like python or C.
 The fine details and each keyword will be further described on this page.
 
-## Variables, fields and variable types
+# Variables, fields and variable types
 There are currently 14(16 if counting duplicates) builtin variable types.<br/>
 Here's a list of all of the current available types:
 |  Type  | Description |
@@ -49,7 +48,7 @@ Since fields are defined in the global scope, there is no way of setting their d
 sort of initial execution, so it is recommended to create an initialization function to set initial
 values to fields on program startup.
 
-## Functions
+# Functions
 
 Functions can be either fully declared or just pre-defined. Pre-defined functions will have to be added from within the runtime using internal callbacks or can be loaded from a library.
 The general syntax for a function works like this:
@@ -77,8 +76,8 @@ define function2() = void
 }
 ```
 
-## If-Else statements
-If-else statements work almost exactly like they work in C.
+# If-Else statements
+If-else statements work *almost* exactly like they work in C.
 That means the syntax for a if statements looks like the following:
 ```
 if (condition)
@@ -107,11 +106,11 @@ Normally in C, if `!object` is not met, the condition would already return false
 In baranium however, both conditions are be checked and their results compared to each other.
 Therefore it is advised to check conditions that rely on each other separately when using baranium.
 
-## Loops
+# Loops
 Similar to if-else statements, loops work exactly the same as in C.
 This is how each loop would look like:
 
-### for loop
+## for loop
 ```
 for (int i = 0; i < 10; i++)
 {
@@ -125,7 +124,7 @@ for (; j != 1; --j)
 }
 ```
 
-### while loop
+## while loop
 ```
 while (condition)
 {
@@ -133,7 +132,7 @@ while (condition)
 }
 ```
 
-### do-while loop
+## do-while loop
 ```
 do
 {
@@ -142,7 +141,7 @@ do
 while(condition);
 ```
 
-## Miscellaneous features
+# Miscellaneous features
 Some currently unused features include:
 | Feature | Description |
 | ------- | ----------- |
