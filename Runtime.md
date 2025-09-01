@@ -18,7 +18,6 @@ In order to properly close the runtime handle, the user has to call `baranium_cl
 execution with the appropriate runtime handle as an argument. Otherwise memory leaks will occur.
 
 Example:
-
 ```c
 #include <baranium/runtime.h>
 
@@ -37,6 +36,10 @@ int main(const int argc, const char* argv[])
     // other cleanup stuff ...
 }
 ```
+
+Another important aspect is setting the runtime library path.
+The library path specified where the runtime should search for dependency libraries.
+This can simply be done by passing the desired library path to `baranium_runtime_set_library_path`.
 
 ## Opening and closing scripts
 
