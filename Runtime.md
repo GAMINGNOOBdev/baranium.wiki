@@ -6,11 +6,10 @@ you will be guided through the process of embedding the runtime step by step.
 > example code is mostly written in C
 
 ## Initializing the runtime
-Initializing the runtime is as easy as calling `baranium_init()`. The return
-value of `baranium_init` is a pointer to the runtime handle.
-However simply initializing the runtime is not enough. The newly initialized
-runtime has to be set as the new current context which can be done using
-`baranium_set_context`, since multiple runtimes can be created at once.
+Initializing the runtime is as easy as calling `baranium_init()`.
+The return value of `baranium_init` is a pointer to the runtime handle.
+However simply initializing the runtime is not enough.
+The newly initialized runtime has to be set as the new current context which can be done using `baranium_set_context`, since multiple runtimes can be created at once.
 > [!NOTE]
 > Only one runtime can be the current context
 
